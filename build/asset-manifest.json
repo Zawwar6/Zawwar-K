@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0a2a0fd1.css",
+    "main.js": "/static/js/main.82ba5d89.js",
+    "static/media/noise.gif": "/static/media/noise.2290dc385105e3fd9a35.gif",
+    "static/media/ha.jpg": "/static/media/ha.0222d6288c4adff743b2.jpg",
+    "static/media/he.jpg": "/static/media/he.39ce71a449fe1a9d91e7.jpg",
+    "static/media/cloud.png": "/static/media/cloud.2a60f664bee6889c1d2e.png",
+    "static/media/CosiAzure-Bold.ttf": "/static/media/CosiAzure-Bold.075a131a6977ad2fce57.ttf",
+    "index.html": "/index.html",
+    "main.0a2a0fd1.css.map": "/static/css/main.0a2a0fd1.css.map",
+    "main.82ba5d89.js.map": "/static/js/main.82ba5d89.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a2a0fd1.css",
+    "static/js/main.82ba5d89.js"
+  ]
+}
