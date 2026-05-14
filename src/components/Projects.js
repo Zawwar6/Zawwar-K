@@ -8,46 +8,36 @@ const data = [
         title: "2113 MERC - An USA Shipping Service",
         img1: "./merc.png",
         img2: "./merc.png",
-        description:
-        "2113merc.com is a USA-based import-export service provider offering reliable logistics, customs support, and global trade solutions. Built with React.js and Tailwind CSS, the website delivers a fast, modern, and user-friendly experience for seamless international business.",
         tools: [
             "React JS",
             "Tailwind CSS",
         ],
         liveLink: "https://www.2113merc.com/",
     },
-
     {
         id: 2,
-        title: "SPYLT - An Awwards Website Clone",
-        img1: "./h.png",
-        img2: "./h.png",
-        description:
-            "This project is a Spylt clone built using React.js, Tailwind CSS, and GSAP to deliver smooth animations and a modern UI. The design focuses on clean layouts, fluid transitions, and responsive styling. It replicates the Awwwards-style interactive experience with powerful motion effects.",
+        title: "FASTER- SHOPIFY STORE",
+        img1: "./faster.png",
+        img2: "./faster.png",
         tools: [
-            "React JS",
+            "Shopify",
             "Tailwind CSS",
-            "GSAP"
+            "Liquid JS"
         ],
-        liveLink: "https://gsap-awwards.vercel.app/",
+        liveLink: "https://pk.hellofaster.com/",
     },
     {
         id: 3,
-        title: "Proxima - A Powerful Project Management App",
-        img1: "https://res.cloudinary.com/dh0ado2ir/image/upload/v1677934511/Screenshot_33_b3fq76.png",
-        img2: "https://res.cloudinary.com/dh0ado2ir/image/upload/v1677934525/Screenshot_35_f60au2.png",
-        description:
-            "Proxima is a secure and powerful project management system built with React, Express, Tailwind CSS, Node.js, and MongoDB. It features JWT authentication, easy project creation, task assignment, and progress tracking. Proxima is highly customizable, responsive, and scalable.",
+        title: "CAMALI - UAE BASED CLINIC",
+        img1: "./camali.png",
+        img2: "./camali.png",
         tools: [
-            "React",
-            "Nodejs",
-            "Express",
-            "Jwt",
-            "Mongodb",
+            "Wordpress",
+            "Php",
             "Tailwind CSS",
-            "Context-api",
+            "ACF"
         ],
-        liveLink: "https://proxima-app-project.netlify.app",
+        liveLink: "http://camaliclinic.com/",
     },
     {
         id: 4,
